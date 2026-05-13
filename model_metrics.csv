@@ -1,0 +1,2 @@
+Metric,MAE,R2_Score,RMSE,CV_R2_Mean,CV_R2_Std,Training_Samples,Countries_Predicted,Olympic_Year_Pred,Host_City
+Total Medals Prediction,3.46,0.917,8.42,0.645,0.143,2396,205,2028,Los Angeles

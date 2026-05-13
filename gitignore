@@ -1,0 +1,33 @@
+# -----------------------------------------------
+# LARGE DATA FILES  (download from Kaggle instead)
+# Source: https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results
+# -----------------------------------------------
+athlete_events.csv
+
+# -----------------------------------------------
+# TRAINED MODEL  (regenerate by running olympics_predict.py)
+# -----------------------------------------------
+rf_medals_model.joblib
+
+# -----------------------------------------------
+# POWER BI  (binary file — track with Git LFS if needed)
+# -----------------------------------------------
+*.pbix
+
+# -----------------------------------------------
+# PYTHON
+# -----------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# -----------------------------------------------
+# OS & EDITOR
+# -----------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

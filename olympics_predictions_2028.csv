@@ -1,0 +1,206 @@
+Country,NOC,Predicted_Total_Medals_2028,Predicted_Gold_2028,Predicted_Silver_2028,Confidence_Interval_Low,Confidence_Interval_High,Historical_Avg_Medals,Trend,Year,Season,City,Predicted_Rank
+USA,USA,264,136,128,196,333,276.0,-7.5,2028,Summer,Los Angeles,1
+Germany,GER,147,48,99,89,206,114.0,-27.5,2028,Summer,Los Angeles,2
+UK,GBR,133,52,81,63,202,88.0,34.5,2028,Summer,Los Angeles,3
+Russia,RUS,126,48,78,84,168,157.0,-24.5,2028,Summer,Los Angeles,4
+France,FRA,99,24,75,49,148,70.7,14.5,2028,Summer,Los Angeles,5
+Australia,AUS,89,30,59,28,151,140.0,-21.5,2028,Summer,Los Angeles,6
+Brazil,BRA,72,35,37,5,140,59.0,9.5,2028,Summer,Los Angeles,7
+Italy,ITA,64,13,51,47,81,71.3,-18.0,2028,Summer,Los Angeles,8
+Japan,JPN,61,17,44,42,80,76.0,-4.5,2028,Summer,Los Angeles,9
+Canada,CAN,60,9,51,28,93,35.7,19.0,2028,Summer,Los Angeles,10
+Spain,ESP,53,13,40,39,68,54.3,16.5,2028,Summer,Los Angeles,11
+Netherlands,NED,52,15,37,35,70,69.0,-4.0,2028,Summer,Los Angeles,12
+South Korea,KOR,46,16,30,17,75,63.7,4.5,2028,Summer,Los Angeles,13
+New Zealand,NZL,32,7,25,7,56,16.0,10.5,2028,Summer,Los Angeles,14
+Serbia,SRB,31,7,24,0,63,14.7,1.5,2028,Summer,Los Angeles,15
+Denmark,DEN,31,9,22,16,46,21.3,-6.5,2028,Summer,Los Angeles,15
+Jamaica,JAM,30,8,22,0,91,17.3,6.0,2028,Summer,Los Angeles,17
+Croatia,CRO,29,8,21,9,48,20.3,7.0,2028,Summer,Los Angeles,18
+Ukraine,UKR,28,7,21,11,45,34.7,-10.5,2028,Summer,Los Angeles,20
+Argentina,ARG,28,15,13,7,50,39.7,-15.0,2028,Summer,Los Angeles,20
+Hungary,HUN,28,12,16,6,49,31.0,-7.0,2028,Summer,Los Angeles,20
+Belarus,BLR,24,6,18,8,41,22.3,4.0,2028,Summer,Los Angeles,22
+Romania,ROU,24,5,19,1,46,25.7,-11.5,2028,Summer,Los Angeles,22
+Poland,POL,23,6,17,0,53,14.7,0.0,2028,Summer,Los Angeles,25
+Cuba,CUB,23,8,15,0,48,41.0,-24.0,2028,Summer,Los Angeles,25
+Sweden,SWE,23,5,18,3,42,13.7,5.0,2028,Summer,Los Angeles,25
+Kazakhstan,KAZ,18,6,12,6,29,11.3,2.5,2028,Summer,Los Angeles,27
+Norway,NOR,17,6,11,0,48,15.3,5.0,2028,Summer,Los Angeles,28
+Mexico,MEX,16,5,11,0,35,10.7,10.0,2028,Summer,Los Angeles,29
+South Africa,RSA,16,3,13,2,31,6.7,-0.5,2028,Summer,Los Angeles,29
+Czech Republic,CZE,14,4,10,5,23,11.3,0.5,2028,Summer,Los Angeles,31
+Turkey,TUR,13,3,10,5,21,7.7,-3.0,2028,Summer,Los Angeles,32
+Belgium,BEL,12,2,10,0,31,3.7,0.0,2028,Summer,Los Angeles,33
+Kenya,KEN,12,3,9,0,34,11.0,2.0,2028,Summer,Los Angeles,33
+Greece,GRE,11,3,8,0,27,13.7,-14.0,2028,Summer,Los Angeles,35
+Switzerland,SUI,11,3,8,4,19,7.3,-1.5,2028,Summer,Los Angeles,35
+Nigeria,NGR,10,3,7,0,21,10.3,-4.0,2028,Summer,Los Angeles,37
+Colombia,COL,9,3,6,0,28,4.0,3.0,2028,Summer,Los Angeles,38
+Iran,IRI,9,2,7,3,16,6.7,3.0,2028,Summer,Los Angeles,38
+Azerbaijan,AZE,8,2,6,3,13,7.3,2.5,2028,Summer,Los Angeles,40
+Lithuania,LTU,7,2,5,3,10,4.3,1.0,2028,Summer,Los Angeles,43
+Trinidad,TTO,7,2,5,3,10,5.7,4.5,2028,Summer,Los Angeles,43
+Egypt,EGY,7,2,5,0,26,2.7,-1.5,2028,Summer,Los Angeles,43
+Slovakia,SVK,7,2,5,3,12,8.3,-2.5,2028,Summer,Los Angeles,43
+India,IND,7,2,5,0,22,3.3,2.5,2028,Summer,Los Angeles,43
+Thailand,THA,6,2,4,2,9,5.0,-2.5,2028,Summer,Los Angeles,50
+Montenegro,MNE,6,3,3,0,25,7.0,14.0,2028,Summer,Los Angeles,50
+Ethiopia,ETH,6,2,4,2,10,7.0,-0.0,2028,Summer,Los Angeles,50
+Uzbekistan,UZB,6,2,4,2,10,4.7,-1.0,2028,Summer,Los Angeles,50
+China,HKG,6,6,0,0,49,79.7,-6.0,2028,Summer,Los Angeles,50
+Georgia,GEO,6,2,4,4,9,5.7,1.5,2028,Summer,Los Angeles,50
+Bulgaria,BUL,6,2,4,1,12,8.0,-7.5,2028,Summer,Los Angeles,50
+North Korea,PRK,6,2,4,2,9,5.7,0.5,2028,Summer,Los Angeles,50
+Slovenia,SLO,6,1,5,2,11,5.0,0.0,2028,Summer,Los Angeles,50
+Bahamas,BAH,6,2,4,0,12,4.3,1.0,2028,Summer,Los Angeles,50
+Taiwan,TPE,5,1,4,1,9,5.0,-3.5,2028,Summer,Los Angeles,57
+Austria,AUT,5,1,4,1,10,3.7,-4.0,2028,Summer,Los Angeles,57
+Indonesia,INA,5,1,4,2,8,4.7,-1.5,2028,Summer,Los Angeles,57
+Fiji,FIJ,5,2,3,0,26,0.0,0.0,2028,Summer,Los Angeles,57
+Ireland,IRL,4,1,3,1,7,2.7,2.5,2028,Summer,Los Angeles,62
+Tunisia,TUN,4,1,3,2,5,1.3,1.5,2028,Summer,Los Angeles,62
+Dominican Republic,DOM,4,1,3,0,17,1.7,0.5,2028,Summer,Los Angeles,62
+Portugal,POR,4,1,3,0,7,2.3,-0.5,2028,Summer,Los Angeles,62
+Mongolia,MGL,4,1,3,1,7,3.3,2.0,2028,Summer,Los Angeles,62
+Finland,FIN,4,1,3,1,6,4.0,1.5,2028,Summer,Los Angeles,62
+Morocco,MAR,3,0,3,1,4,2.0,-1.0,2028,Summer,Los Angeles,70
+Paraguay,PAR,3,2,1,0,9,5.7,-8.5,2028,Summer,Los Angeles,70
+Venezuela,VEN,3,1,2,2,5,1.3,-0.5,2028,Summer,Los Angeles,70
+Algeria,ALG,3,1,2,2,4,1.0,0.5,2028,Summer,Los Angeles,70
+Zimbabwe,ZIM,3,1,2,0,7,2.3,-1.5,2028,Summer,Los Angeles,70
+Armenia,ARM,3,1,2,0,5,3.0,1.5,2028,Summer,Los Angeles,70
+Latvia,LAT,3,1,2,0,7,3.3,-0.5,2028,Summer,Los Angeles,70
+Estonia,EST,3,0,3,1,5,2.7,-0.5,2028,Summer,Los Angeles,70
+Iceland,ISL,3,1,2,0,10,4.7,0.0,2028,Summer,Los Angeles,70
+Angola,ANG,2,0,2,0,4,0.0,0.0,2028,Summer,Los Angeles,79
+Malaysia,MAS,2,0,2,1,3,1.0,1.0,2028,Summer,Los Angeles,79
+Israel,ISR,2,0,2,1,4,1.0,-1.0,2028,Summer,Los Angeles,79
+Puerto Rico,PUR,2,0,2,1,3,0.7,1.0,2028,Summer,Los Angeles,79
+Bahrain,BRN,2,1,1,0,7,0.3,0.5,2028,Summer,Los Angeles,79
+Singapore,SGP,2,0,2,0,5,2.3,2.0,2028,Summer,Los Angeles,79
+Ecuador,ECU,2,0,2,1,4,0.3,0.0,2028,Summer,Los Angeles,79
+Chile,CHI,2,1,1,1,4,1.7,-2.0,2028,Summer,Los Angeles,79
+Peru,PER,2,1,1,0,4,0.0,0.0,2028,Summer,Los Angeles,79
+Qatar,QAT,2,1,1,0,5,0.7,1.0,2028,Summer,Los Angeles,79
+Senegal,SEN,1,0,1,0,4,0.0,0.0,2028,Summer,Los Angeles,91
+Tajikistan,TJK,1,0,1,0,2,1.0,0.5,2028,Summer,Los Angeles,91
+Uganda,UGA,1,0,1,0,2,0.3,0.5,2028,Summer,Los Angeles,91
+Uruguay,URU,1,0,1,0,1,0.0,0.0,2028,Summer,Los Angeles,91
+Honduras,HON,1,0,1,0,3,0.0,0.0,2028,Summer,Los Angeles,91
+Kyrgyzstan,KGZ,1,0,1,0,2,0.7,0.0,2028,Summer,Los Angeles,91
+Guatemala,GUA,1,0,1,0,2,0.3,0.5,2028,Summer,Los Angeles,91
+Iraq,IRQ,1,0,1,0,2,0.0,0.0,2028,Summer,Los Angeles,91
+Individual Olympic Athletes,IOA,1,0,1,0,2,1.0,-1.5,2028,Summer,Los Angeles,91
+Saudi Arabia,KSA,1,0,1,0,4,1.3,2.0,2028,Summer,Los Angeles,91
+Moldova,MDA,1,0,1,0,3,1.0,1.0,2028,Summer,Los Angeles,91
+Cameroon,CMR,1,0,1,0,4,0.7,-0.5,2028,Summer,Los Angeles,91
+Vietnam,VIE,1,0,1,0,3,0.3,0.0,2028,Summer,Los Angeles,91
+Cyprus,CYP,1,0,1,0,1,0.3,0.5,2028,Summer,Los Angeles,91
+Eritrea,ERI,0,0,0,0,0,0.3,-0.5,2028,Summer,Los Angeles,152
+El Salvador,ESA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Equatorial Guinea,GEQ,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Ghana,GHA,0,0,0,0,1,0.0,0.0,2028,Summer,Los Angeles,152
+Madagascar,MAD,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Grenada,GRN,0,0,0,0,1,0.3,0.5,2028,Summer,Los Angeles,152
+Marshall Islands,MHL,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Mali,MLI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Malta,MLT,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Maldives,MDV,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Malawi,MAW,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+American Samoa,ASA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Turkmenistan,TKM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Suriname,SUR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Curacao,AHO,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Aruba,ARU,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Antigua,ANT,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Somalia,SOM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+"Virgin Islands, British",IVB,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Andorra,AND,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Yemen,YEM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Kuwait,KUW,0,0,0,0,0,0.3,-0.5,2028,Summer,Los Angeles,152
+Guam,GUM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Macedonia,MKD,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Luxembourg,LUX,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Gambia,GAM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Gabon,GAB,0,0,0,0,1,0.3,0.5,2028,Summer,Los Angeles,152
+Guyana,GUY,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Haiti,HAI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Lebanon,LIB,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Libya,LBA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Liechtenstein,LIE,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Lesotho,LES,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Liberia,LBR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Tuvalu,TUV,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Jordan,JOR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Ivory Coast,CIV,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Sudan,SUD,0,0,0,0,0,0.3,0.0,2028,Summer,Los Angeles,152
+Sri Lanka,SRI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Kiribati,KIR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Laos,LAO,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Guinea,GUI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Guinea-Bissau,GBS,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Burundi,BDI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Cambodia,CAM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Palestine,PLE,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Vanuatu,VAN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Palau,PLW,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Pakistan,PAK,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Cook Islands,COK,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Oman,OMA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Comoros,COM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Nauru,NRU,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Namibia,NAM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Democratic Republic of the Congo,COD,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Nepal,NEP,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Nicaragua,NCA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Niger,NIG,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Chad,CHA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Dominica,DMA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Monaco,MON,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Micronesia,FSM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Djibouti,DJI,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Togo,TOG,0,0,0,0,0,0.3,0.0,2028,Summer,Los Angeles,152
+Tonga,TGA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Mauritania,MTN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Mauritius,MRI,0,0,0,0,0,0.3,0.0,2028,Summer,Los Angeles,152
+Tanzania,TAN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Myanmar,MYA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Timor-Leste,TLS,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Mozambique,MOZ,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Costa Rica,CRC,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+United Arab Emirates,UAE,0,0,0,0,0,0.3,-0.5,2028,Summer,Los Angeles,152
+Botswana,BOT,0,0,0,0,1,0.3,0.5,2028,Summer,Los Angeles,152
+Bosnia and Herzegovina,BIH,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Benin,BEN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Belize,BIZ,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Rwanda,RWA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Republic of Congo,CGO,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Burkina Faso,BUR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Brunei,BRU,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Cayman Islands,CAY,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Cape Verde,CPV,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Papua New Guinea,PNG,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Panama,PAN,0,0,0,0,0,0.3,0.0,2028,Summer,Los Angeles,152
+Syria,SYR,0,0,0,0,0,0.3,-0.5,2028,Summer,Los Angeles,152
+Central African Republic,CAF,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Philippines,PHI,0,0,0,0,1,0.0,0.0,2028,Summer,Los Angeles,152
+Boliva,BOL,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Sao Tome and Principe,STP,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Bermuda,BER,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+"Virgin Islands, US",ISV,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Bhutan,BHU,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Saint Kitts,SKN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Saint Lucia,LCA,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Saint Vincent,VIN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Samoa,SAM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+San Marino,SMR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Bangladesh,BAN,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Seychelles,SEY,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Sierra Leone,SLE,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Barbados,BAR,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Solomon Islands,SOL,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Swaziland,SWZ,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Afghanistan,AFG,0,0,0,0,1,0.7,0.5,2028,Summer,Los Angeles,152
+Albania,ALB,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
+Zambia,ZAM,0,0,0,0,0,0.0,0.0,2028,Summer,Los Angeles,152
